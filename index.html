@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harry González - Pólizas de Seguro | Protege Lo Que Más Importa</title>
+  <meta name="description" content="Soluciones de seguros integrales para tu familia, salud y patrimonio. Obtén cotizaciones instantáneas y planes de cobertura personalizados.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navegación -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="nav-content">
+        <div class="logo">
+          <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20 2L4 10V18C4 27.4 10.4 36.2 20 38C29.6 36.2 36 27.4 36 18V10L20 2Z" fill="url(#logo-gradient)"/>
+            <path d="M17 24L12 19L13.4 17.6L17 21.2L26.6 11.6L28 13L17 24Z" fill="white"/>
+            <defs>
+              <linearGradient id="logo-gradient" x1="4" y1="2" x2="36" y2="38" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#6366F1"/>
+                <stop offset="1" stop-color="#8B5CF6"/>
+              </linearGradient>
+            </defs>
+          </svg>
+          <span class="logo-text">Harry González - Pólizas de Seguro</span>
+        </div>
+        <ul class="nav-links">
+          <li><a href="#home">Inicio</a></li>
+          <li><a href="#coverage">Coberturas</a></li>
+          <li><a href="#about">Nosotros</a></li>
+          <li><a href="#testimonials">Testimonios</a></li>
+          <li><a href="#contact">Contacto</a></li>
+        </ul>
+        <button class="btn btn-primary">Obtener Cotización</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Sección Hero -->
+  <section class="hero" id="home">
+    <div class="hero-background">
+      <div class="gradient-orb orb-1"></div>
+      <div class="gradient-orb orb-2"></div>
+      <div class="gradient-orb orb-3"></div>
+    </div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1 class="hero-title">
+            <span class="title-line">Protege Tu</span>
+            <span class="title-line typing-container">
+              <span class="type" id="typeTarget"></span>
+            </span>
+          </h1>
+          <p class="hero-description">
+            Soluciones de seguros integrales adaptadas a tus necesidades. Desde protección familiar hasta cobertura de auto, 
+            te tenemos cubierto con tarifas competitivas y servicio excepcional.
+          </p>
+          <div class="hero-cta">
+            <button class="btn btn-large btn-primary">Comienza Hoy</button>
+            <button class="btn btn-large btn-secondary">Más Información</button>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <div class="stat-number">500K+</div>
+              <div class="stat-label">Clientes Satisfechos</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">$2B+</div>
+              <div class="stat-label">Cobertura Proporcionada</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">98%</div>
+              <div class="stat-label">Tasa de Satisfacción</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-image">
+          <div class="image-card">
+            <img src="images/hero.png" alt="Protección de Seguros">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección de Coberturas -->
+  <section class="coverage" id="coverage">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Nuestros Planes de Cobertura</h2>
+        <p class="section-subtitle">Soluciones de seguros personalizadas para cada aspecto de tu vida</p>
+      </div>
+      <div class="coverage-grid">
+        <div class="coverage-card">
+          <div class="card-icon">
+            <img src="images/family.png" alt="Protección Familiar">
+          </div>
+          <h3 class="card-title">Seguro de Vida</h3>
+          <p class="card-description">Asegura el futuro de tu familia con una cobertura de seguro de vida integral que brinda tranquilidad.</p>
+          <ul class="card-features">
+            <li>Opciones de Vida Temporal y Permanente</li>
+            <li>Planes de Primas Flexibles</li>
+            <li>Soporte al Cliente 24/7</li>
+            <li>Procesamiento Rápido de Reclamos</li>
+          </ul>
+          <button class="btn btn-card">Más Información</button>
+        </div>
+
+        <div class="coverage-card featured">
+          <div class="featured-badge">Más Popular</div>
+          <div class="card-icon">
+            <img src="images/health.png" alt="Seguro de Salud">
+          </div>
+          <h3 class="card-title">Seguro de Salud</h3>
+          <p class="card-description">Cobertura médica integral para ti y tus seres queridos con acceso a los mejores proveedores de atención médica.</p>
+          <ul class="card-features">
+            <li>Red Nacional</li>
+            <li>Cuidado Preventivo Incluido</li>
+            <li>Cobertura de Medicamentos</li>
+            <li>Opciones Dentales y de Visión</li>
+          </ul>
+          <button class="btn btn-card btn-primary">Comenzar</button>
+        </div>
+
+        <div class="coverage-card">
+          <div class="card-icon">
+            <img src="images/auto.png" alt="Seguro de Auto">
+          </div>
+          <h3 class="card-title">Seguro de Auto</h3>
+          <p class="card-description">Conduce con confianza sabiendo que estás protegido con nuestra cobertura integral de seguro de auto.</p>
+          <ul class="card-features">
+            <li>Colisión y Cobertura Completa</li>
+            <li>Asistencia en Carretera</li>
+            <li>Descuentos Multi-Auto</li>
+            <li>Perdón de Accidentes</li>
+          </ul>
+          <button class="btn btn-card">Más Información</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección de Características -->
+  <section class="features">
+    <div class="container">
+      <div class="features-content">
+        <div class="features-text">
+          <h2 class="section-title">¿Por Qué Elegirnos?</h2>
+          <div class="feature-list">
+            <div class="feature-item">
+              <div class="feature-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+              </div>
+              <div class="feature-content">
+                <h3>Cotizaciones Instantáneas</h3>
+                <p>Obtén cotizaciones de seguros personalizadas en minutos con nuestro sistema avanzado impulsado por IA.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                </svg>
+              </div>
+              <div class="feature-content">
+                <h3>Seguro y Privado</h3>
+                <p>Tus datos están protegidos con encriptación de nivel bancario y políticas de privacidad estrictas.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+              </div>
+              <div class="feature-content">
+                <h3>Protección Confiable</h3>
+                <p>Más de 20 años de experiencia brindando cobertura de seguros confiable a familias.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+              </div>
+              <div class="feature-content">
+                <h3>Soporte Experto</h3>
+                <p>Asesores de seguros dedicados disponibles 24/7 para ayudarte a tomar la decisión correcta.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="features-visual">
+          <div class="visual-card card-1">
+            <div class="card-header">
+              <div class="card-dot"></div>
+              <div class="card-dot"></div>
+              <div class="card-dot"></div>
+            </div>
+            <div class="card-body">
+              <div class="metric">
+                <div class="metric-label">Reclamos Procesados</div>
+                <div class="metric-value">1.2M+</div>
+              </div>
+              <div class="chart-bars">
+                <div class="bar" style="height: 60%"></div>
+                <div class="bar" style="height: 80%"></div>
+                <div class="bar" style="height: 70%"></div>
+                <div class="bar" style="height: 95%"></div>
+                <div class="bar" style="height: 85%"></div>
+              </div>
+            </div>
+          </div>
+          <div class="visual-card card-2">
+            <div class="shield-icon">
+              <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                <path d="M30 5L8 15V27C8 40.8 15.6 54.3 30 57C44.4 54.3 52 40.8 52 27V15L30 5Z" fill="url(#shield-gradient)"/>
+                <defs>
+                  <linearGradient id="shield-gradient" x1="8" y1="5" x2="52" y2="57" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#6366F1"/>
+                    <stop offset="1" stop-color="#8B5CF6"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <div class="shield-text">Protegido</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección de Testimonios -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Lo Que Dicen Nuestros Clientes</h2>
+        <p class="section-subtitle">Historias reales de personas reales a las que hemos ayudado a proteger</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">
+            "Obtener un seguro fue muy fácil. El proceso fue rápido, las tarifas fueron competitivas, 
+            y el servicio al cliente fue excepcional. ¡Altamente recomendado!"
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar">JD</div>
+            <div class="author-info">
+              <div class="author-name">Jennifer Davis</div>
+              <div class="author-title">Propietaria de Pequeña Empresa</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">
+            "Después de comparar múltiples proveedores, ofrecieron el mejor valor y cobertura. 
+            Su equipo me ayudó a entender exactamente lo que necesitaba."
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar">MR</div>
+            <div class="author-info">
+              <div class="author-name">Michael Rodríguez</div>
+              <div class="author-title">Padre de Familia</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">
+            "Cuando necesité presentar un reclamo, el proceso fue perfecto. Manejaron todo profesionalmente 
+            y recibí mi pago rápidamente. Verdadera tranquilidad."
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar">SK</div>
+            <div class="author-info">
+              <div class="author-name">Sarah Kim</div>
+              <div class="author-title">Profesional de la Salud</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección de Llamado a la Acción -->
+  <section class="cta">
+    <div class="container">
+      <div class="cta-content">
+        <h2 class="cta-title">¿Listo Para Estar Protegido?</h2>
+        <p class="cta-description">Únete a más de 500,000 clientes satisfechos que confían en nosotros para sus necesidades de seguros.</p>
+        <div class="cta-buttons">
+          <button class="btn btn-large btn-white">Obtén Tu Cotización Gratis</button>
+          <button class="btn btn-large btn-outline">Habla con un Experto</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pie de Página -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-column">
+          <div class="footer-logo">
+            <svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M20 2L4 10V18C4 27.4 10.4 36.2 20 38C29.6 36.2 36 27.4 36 18V10L20 2Z" fill="url(#footer-logo-gradient)"/>
+              <path d="M17 24L12 19L13.4 17.6L17 21.2L26.6 11.6L28 13L17 24Z" fill="white"/>
+              <defs>
+                <linearGradient id="footer-logo-gradient" x1="4" y1="2" x2="36" y2="38" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#6366F1"/>
+                  <stop offset="1" stop-color="#8B5CF6"/>
+                </linearGradient>
+              </defs>
+            </svg>
+            <span class="logo-text">Harry González</span>
+          </div>
+          <p class="footer-description">Protegiendo lo que más importa desde 2003. Tu socio de confianza en soluciones de seguros integrales.</p>
+        </div>
+        <div class="footer-column">
+          <h4 class="footer-heading">Productos</h4>
+          <ul class="footer-links">
+            <li><a href="#life">Seguro de Vida</a></li>
+            <li><a href="#health">Seguro de Salud</a></li>
+            <li><a href="#auto">Seguro de Auto</a></li>
+            <li><a href="#home">Seguro de Hogar</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4 class="footer-heading">Empresa</h4>
+          <ul class="footer-links">
+            <li><a href="#about">Sobre Nosotros</a></li>
+            <li><a href="#careers">Carreras</a></li>
+            <li><a href="#press">Prensa</a></li>
+            <li><a href="#blog">Blog</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4 class="footer-heading">Soporte</h4>
+          <ul class="footer-links">
+            <li><a href="#help">Centro de Ayuda</a></li>
+            <li><a href="#contact">Contáctanos</a></li>
+            <li><a href="#claims">Presentar un Reclamo</a></li>
+            <li><a href="#faq">Preguntas Frecuentes</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Harry González - Pólizas de Seguro. Todos los derechos reservados.</p>
+        <div class="footer-legal">
+          <a href="#privacy">Política de Privacidad</a>
+          <a href="#terms">Términos de Servicio</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
